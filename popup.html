@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>标签页整理助手</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>标签页整理助手</h1>
+      <div class="stats">
+        <span id="totalTabs">0 个标签页</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- 重复网址区域 -->
+      <section class="section duplicates-section" id="duplicatesSection">
+        <h2 class="section-title">
+          <span class="icon">🔔</span>
+          重复网址
+          <span class="count" id="duplicatesCount">0</span>
+        </h2>
+        <div class="tab-list" id="duplicatesList"></div>
+      </section>
+
+      <!-- 分组区域 -->
+      <section class="section" id="dingtalkSection">
+        <h2 class="section-title">
+          <span class="icon">📄</span>
+          钉钉文档
+          <span class="count" id="dingtalkCount">0</span>
+        </h2>
+        <div class="tab-list" id="dingtalkList"></div>
+      </section>
+
+      <section class="section" id="entertainmentSection">
+        <h2 class="section-title">
+          <span class="icon">🎮</span>
+          娱乐
+          <span class="count" id="entertainmentCount">0</span>
+        </h2>
+        <div class="tab-list" id="entertainmentList"></div>
+      </section>
+
+      <section class="section" id="toolsSection">
+        <h2 class="section-title">
+          <span class="icon">🛠️</span>
+          效率工具
+          <span class="count" id="toolsCount">0</span>
+        </h2>
+        <div class="tab-list" id="toolsList"></div>
+      </section>
+
+      <section class="section" id="newsSection">
+        <h2 class="section-title">
+          <span class="icon">📰</span>
+          新闻
+          <span class="count" id="newsCount">0</span>
+        </h2>
+        <div class="tab-list" id="newsList"></div>
+      </section>
+
+      <section class="section" id="othersSection">
+        <h2 class="section-title">
+          <span class="icon">📦</span>
+          其他
+          <span class="count" id="othersCount">0</span>
+        </h2>
+        <div class="tab-list" id="othersList"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- 撒花动画容器 -->
+  <div id="confetti-container"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

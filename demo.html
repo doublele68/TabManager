@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>标签页整理助手 - 演示版</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* 演示模式额外样式 */
+    .demo-banner {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 12px 24px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    
+    .demo-banner a {
+      color: #fff;
+      text-decoration: underline;
+      margin-left: 8px;
+    }
+    
+    .install-guide {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+    
+    .install-guide h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+      color: #333;
+    }
+    
+    .install-guide ol {
+      padding-left: 20px;
+      color: #666;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    
+    .install-guide li {
+      margin-bottom: 6px;
+    }
+    
+    .code-block {
+      background: #f5f5f5;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-family: 'Monaco', 'Menlo', monospace;
+      font-size: 13px;
+      color: #333;
+      margin-top: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    这是演示模式，实际使用时请安装 Chrome 扩展
+    <a href="#install">查看安装方法</a>
+  </div>
+
+  <div class="container">
+    <div class="install-guide" id="install">
+      <h3>📦 Chrome 扩展安装方法</h3>
+      <ol>
+        <li>打开 Chrome 浏览器，访问 <code>chrome://extensions/</code></li>
+        <li>开启右上角的「开发者模式」</li>
+        <li>点击「加载已解压的扩展程序」</li>
+        <li>选择本项目文件夹 <code>/Users/andan/Downloads/Qoder_test</code></li>
+        <li>安装完成后，点击浏览器工具栏的扩展图标即可使用</li>
+      </ol>
+      <div class="code-block">
+        项目路径: /Users/andan/Downloads/Qoder_test
+      </div>
+    </div>
+
+    <header class="header">
+      <h1>标签页整理助手</h1>
+      <div class="stats">
+        <span id="totalTabs">0 个标签页</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- 重复网址区域 -->
+      <section class="section duplicates-section" id="duplicatesSection">
+        <h2 class="section-title">
+          <span class="icon">🔔</span>
+          重复网址
+          <span class="count" id="duplicatesCount">0</span>
+        </h2>
+        <div class="tab-list" id="duplicatesList"></div>
+      </section>
+
+      <!-- 分组区域 -->
+      <section class="section" id="dingtalkSection">
+        <h2 class="section-title">
+          <span class="icon">📄</span>
+          钉钉文档
+          <span class="count" id="dingtalkCount">0</span>
+        </h2>
+        <div class="tab-list" id="dingtalkList"></div>
+      </section>
+
+      <section class="section" id="entertainmentSection">
+        <h2 class="section-title">
+          <span class="icon">🎮</span>
+          娱乐
+          <span class="count" id="entertainmentCount">0</span>
+        </h2>
+        <div class="tab-list" id="entertainmentList"></div>
+      </section>
+
+      <section class="section" id="toolsSection">
+        <h2 class="section-title">
+          <span class="icon">🛠️</span>
+          效率工具
+          <span class="count" id="toolsCount">0</span>
+        </h2>
+        <div class="tab-list" id="toolsList"></div>
+      </section>
+
+      <section class="section" id="newsSection">
+        <h2 class="section-title">
+          <span class="icon">📰</span>
+          新闻
+          <span class="count" id="newsCount">0</span>
+        </h2>
+        <div class="tab-list" id="newsList"></div>
+      </section>
+
+      <section class="section" id="othersSection">
+        <h2 class="section-title">
+          <span class="icon">📦</span>
+          其他
+          <span class="count" id="othersCount">0</span>
+        </h2>
+        <div class="tab-list" id="othersList"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- 撒花动画容器 -->
+  <div id="confetti-container"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
