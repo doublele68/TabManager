@@ -15,7 +15,9 @@
 
 ### Overview
 
-TabHaven is a Chrome extension that helps you organize and manage your browser tabs.
+Do you also find yourself opening hundreds of Chrome tabs, never closing them, until one day you just can't take it anymore and close them all?
+
+Now, TabHaven is here! It's a Chrome extension designed to help you organize and manage your browser tabs.
 
 ### Features
 
@@ -49,7 +51,8 @@ TabHaven is a Chrome extension that helps you organize and manage your browser t
 
 ### 简介
 
-TabHaven 是一款 Chrome 浏览器扩展，帮助您整理和管理浏览器标签页。
+你是否跟我一样总是开了成千上百个Chrome标签页从不关闭，直到有一天实在受不了了就全部关闭，从头再来。
+现在，TabHaven来了！它是一款 Chrome 浏览器扩展，帮助您整理和管理浏览器标签页。
 
 ### 功能特色
 
