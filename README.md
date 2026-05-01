@@ -32,7 +32,7 @@ TabHaven is a Chrome extension that helps you organize and manage your browser t
 2. Open Chrome and navigate to `chrome://extensions/`
 3. Enable **Developer mode** in the top-right corner
 4. Click **Load unpacked** and select the extension folder
-5. Click the TabHaven icon in your Chrome toolbar to launch
+5. Click the TabHaven icon in your Chrome toolbar to launch（Recommend to pin this extension）
 
 ### Usage
 
@@ -66,7 +66,7 @@ TabHaven 是一款 Chrome 浏览器扩展，帮助您整理和管理浏览器标
 2. 打开 Chrome 浏览器，访问 `chrome://extensions/`
 3. 在右上角开启**开发者模式**
 4. 点击**加载已解压的扩展程序**，选择扩展文件夹
-5. 点击 Chrome 工具栏中的 TabHaven 图标即可启动
+5. 点击 Chrome 工具栏中拓展程序中的 TabHaven 图标即可启动（建议固定此拓展程序，使用更便捷）
 
 ### 使用指南
 
